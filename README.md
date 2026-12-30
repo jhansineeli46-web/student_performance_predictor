@@ -50,3 +50,8 @@ The main objective is to help students and educators understand academic perform
 **N. Jhansi**
 
 Department of Computer Science and Engineering
+## Live Project Demo
+
+Click the link below to view and use the Student Performance Predictor:
+
+[Open Student Performance Predictor](https://student-performance-predictor-f22b.onrender.com)
