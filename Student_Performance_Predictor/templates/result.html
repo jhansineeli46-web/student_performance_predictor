@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Performance Result</h1>
+
+        <p>Your predicted final marks are:</p>
+
+        <h2>{{ marks }} / 100</h2>
+        <p>Performance Level: {{ performance }}</p>
+
+        <a href="/">
+            <button type="button">Predict Again</button>
+        </a>
+
+    </div>
+
+</body>
+</html>
